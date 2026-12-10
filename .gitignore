@@ -1,0 +1,7 @@
+
+
+# Restored packages and generated IDE/build artifacts
+.vs/
+bin/
+obj/
+packages/
